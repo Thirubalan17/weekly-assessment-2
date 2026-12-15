@@ -1,5 +1,4 @@
 How to setup: 
-Quickstart:
    pip install pandas numpy scikit-learn sentence-transformers python-dotenv weasyprint
 
 Task 1: Support Ticket Data Cleaning, Classification & Clustering (pandas & scikit-learn)
