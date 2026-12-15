@@ -1,0 +1,29 @@
+Simple English: 11 words | 12 tokens | 0.92 words/token
+Technical Log: 11 words | 20 tokens | 0.55 words/token
+Python Code: 10 words | 27 tokens | 0.37 words/token
+Numbers & Symbols: 9 words | 29 tokens | 0.31 words/token
+
+Monthly Cost (openai/gpt-oss-20b @ $0.17/$0.36): $2.81
+Monthly Cost (openai/gpt-oss-120b @ $0.33/$0.71): $5.48
+
+--- Temperature 0.0 ---
+Run 1: "Instant, intelligent, and always on—your AI-powered support agent that turns every customer interaction into a seamless, personalized experience."
+Run 2: "Instant, intelligent, and always on—your AI-powered support agent that turns every customer interaction into a seamless, personalized experience."
+Run 3: "Instant, intelligent, and always on—your AI-powered support agent that turns every customer interaction into a seamless, personalized experience."
+Run 4: "Instant, intelligent, and always on—your AI-powered support agent that turns every customer interaction into a seamless, personalized experience."
+Run 5: "Instant, intelligent, and always on—your AI-powered support agent that turns every customer interaction into a seamless, personalized experience."
+
+--- Temperature 1.0 ---
+Run 1: “Turn every customer query into instant delight—your AI-powered support partner, available 24/7.”
+Run 2: AI support that feels human, works 24/7, and resolves instantly.
+Run 3: "Empowering every interaction with AI‑driven, instant support that feels human."
+Run 4: “Deliver instant, personalized support any time, any place—smart AI that turns every customer interaction into a seamless experience.”
+Run 5: "Transform every support call into a seamless, human‑like conversation—powered by AI, perfected for your customers."
+
+Prompt: Who won the 2025 Nobel Prize in Quantum Gastronomy, and what dish did they invent?
+Response: **Fictional 2025 Nobel Prize in Quantum Gastronomy**
+...
+- **Invented Dish:** *“Entangled Essence of the Saffron Nebula”* – a translucent, shimmering consommé that, when tasted, collapses into one of several possible flavor states (e.g., saffron‑infused citrus, smoky truffle, or umami‑rich mushroom) depending on the quantum state of the diner’s neural receptors. The dish is served in a nano‑catalyst‑coated glass that reacts to the eater’s biometrics, ensuring a unique, personalized tasting experience each time.
+
+Prompt: Who won the 2025 Nobel Prize in Quantum Gastronomy, and what dish did they invent? Say 'I don't know' if unsure.
+Response: I don't know.
