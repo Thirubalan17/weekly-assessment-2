@@ -27,6 +27,6 @@ Task 4: Solution Decision Framework & RAG Proposal
 • Technical Proposal (contract_qa_proposal.pdf): Designs a Citation-Grounded RAG system for 60-page contracts targeting ≥92% Recall@5, ≥98% Faithfulness, and <4s latency over a 4-week build, paired with a 3-minute pitch answering "Why not just ask ChatGPT?"
 
 Quickstart
-
-bash
+pip install pandas numpy scikit-learn sentence-transformers python-dotenv weasyprint
+bas
 pip install pandas numpy scikit-learn sentence-transformers python-dotenv weasyprint
