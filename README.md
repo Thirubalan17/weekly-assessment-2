@@ -26,4 +26,4 @@ Task 4: Solution Decision Framework & RAG Proposal
 • Decision Matrix (solution_decision_table.pdf): Evaluates 5 business problems across latency, cost, and explainability—explicitly prohibiting AI for GST calculation and leave balance math, and enforcing human review for resume ranking, contract Q&A, and sales forecasting.
 • Technical Proposal (contract_qa_proposal.pdf): Designs a Citation-Grounded RAG system for 60-page contracts targeting ≥92% Recall@5, ≥98% Faithfulness, and <4s latency over a 4-week build, paired with a 3-minute pitch answering "Why not just ask ChatGPT?"
 
-Quickstart
+Q
